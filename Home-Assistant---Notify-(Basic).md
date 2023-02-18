@@ -6,7 +6,7 @@ Add the following to your Home Assistant `configuration.yaml` file making sure y
 notify:
     name: pixelit
     platform: rest
-    resource: http://your-PixelIt-ip/api/screen
+    resource: http://your-pixelIt-ip/api/screen
     method: POST_JSON
     data:
       text:

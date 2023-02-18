@@ -29,4 +29,4 @@ data:
     message: "This is a test message from Home Assistant."
 ```
 
-You should now see the message on your PixelIt.
+You should now see the message on your PixelIt display 😀.

@@ -1,6 +1,6 @@
-Below is a simple Home Assistant integration that sends a message to PixelIt using the Notify integration and PixelIt API:
+Below is a simple Home Assistant integration that sends a message to your PixelIt using the Notify integration and PixelIt API:
 
-Add the following to your Home Assistant `configuration.yaml` file:
+Add the following to your Home Assistant `configuration.yaml` file making sure you change `your-pixelIt-ip` to your actual PixelIt ip:
 
 ```
 notify:

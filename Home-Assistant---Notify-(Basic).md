@@ -21,10 +21,12 @@ notify:
           "y": 0
 ```
 
-then within your home assistant automation or script call it with the following:
+then within your Home Assistant automation or script call it with the following:
 
 ```
 service: notify.pixelit
 data:
     message: "This is a test message from Home Assistant."
 ```
+
+You should now see the message on your PixelIt.

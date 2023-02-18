@@ -30,3 +30,5 @@ data:
 ```
 
 You should now see the message on your PixelIt display 😀.
+
+NOTE: Feel free to customise settings like `bigFont`, `scrollTextdelay` and `HexColor` to your own liking 👍
